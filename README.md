@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Seu escritório no Claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-escritorio/guia/)
+[![Seu escritório no Claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-escritorio/guia/index.html)
 
 ## O que é
 
