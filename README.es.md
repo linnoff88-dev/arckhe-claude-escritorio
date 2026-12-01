@@ -2,7 +2,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Tu oficina dentro de Claude](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Tu oficina dentro de Claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-escritorio/
 
 ## QuêÂ© es
 
@@ -10,7 +10,7 @@ Un kit gratuito para usar Claude como oficina: escribir documentos, armar presen
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-claude-escritorio/
 
 ## El proceso, de principio a fin
 

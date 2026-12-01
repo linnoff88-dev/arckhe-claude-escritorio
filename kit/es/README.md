@@ -11,4 +11,4 @@ Cuatro pasos, en orden. Lo configuras una vez y lo usas todos los dêÂ­as.
 
 Antes de empezar y antes de compartir: `checklist-planos.md`.
 
-GuêÂ­a completa: https://linnoff88-dev.github.io/
+GuêÂ­a completa: https://linnoff88-dev.github.io/arckhe-claude-escritorio/

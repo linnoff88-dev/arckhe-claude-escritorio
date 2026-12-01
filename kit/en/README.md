@@ -11,4 +11,4 @@ Four steps, in order. Set it up once, use it every day.
 
 Before you start and before you share: `checklist-planos.md`.
 
-Full guide: https://linnoff88-dev.github.io/
+Full guide: https://linnoff88-dev.github.io/arckhe-claude-escritorio/

@@ -1,36 +1,37 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude EscritêÂ³rio ê¢â¬â documentos, presentaciones y diseêÂ±o con tu marca en Claude</title>
 <meta name="description" content="Kit abierto para usar Claude como oficina: Docs, Slides, Design, Dashboards y Motion, con un mêÂ©todo de 4 pasos (contexto, marca, primer modelo, reutilizar), prompts listos y una lista de verificaciêÂ³n de planes.">
 <meta property="og:title" content="Claude EscritêÂ³rio ê¢â¬â ARCKHê AI">
 <meta property="og:description" content="Toda tu oficina dentro de Claude: documentos, presentaciones y diseêÂ±o con tu marca, en 4 pasos.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/
-<link rel="alter&#110;ate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alter&#110;ate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alter&#110;ate" hreflang="es" href="https://linnoff88-dev.github.io/
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-claude-escritorio/
+<link rel="alter&#110;ate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-claude-escritorio/
+<link rel="alter&#110;ate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-claude-escritorio/
+<link rel="alter&#110;ate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-claude-escritorio/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
-  body.light .step .b{background:#FACC15}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
+  body.light .step .b{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -57,7 +58,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -93,7 +94,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .who{display:inline-block;font-size:.78rem;font-family:Sora;font-weight:600;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.4em;vertical-align:middle}
@@ -102,10 +103,10 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   .note{border-left:3px solid var(--amb);background:var(--bg2);padding:14px 16px;border-radius:0 12px 12px 0;color:var(--txt);font-size:.95rem;margin-top:22px}
-  body.light .note{border-left-color:#EAB308;background:#FEF9C3}
+  body.light .note{border-left-color:#6C67BD;background:#6C67BD}
   .note a,.src a{text-decoration:underline}
-  body.light a{color:#854d0e}
-  body.light .note a, body.light .src a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{color:#6C67BD}
+  body.light .note a, body.light .src a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   .src{font-size:.85rem;color:var(--mut);margin-top:14px}
   .bad{color:#f0918a;font-family:Sora;font-weight:600}
   body.light .bad{color:#a83426}
@@ -130,7 +131,7 @@
     <a class="sec" href="#kit">Kit</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/claude-escritorio" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-claude-escritorio" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -143,10 +144,10 @@
       <p class="lead">Documentos, presentaciones y diseêÂ±os con la identidad de tu empresa, creados en una conversaciêÂ³n; tres de ellos incluso en el plan gratuito. ConfigêÂºralo una vez en 4 pasos y deja de empezar desde cero.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar por los 4 pasos</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/claude-escritorio/tree/main/kit/es" target="_blank" rel="noopener">Abrir el kit</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/tree/main/kit/es" target="_blank" rel="noopener">Abrir el kit</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner: tu oficina en Claude: documentos, presentaciones y diseêÂ±o con tu marca"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: tu oficina en Claude: documentos, presentaciones y diseêÂ±o con tu marca"></figure>
   </div>
 </header>
 
@@ -159,7 +160,7 @@
   <span class="chip">QuêÂ© es</span>
   <h2>Cinco herramientas en una sola pestaêÂ±a</h2>
   <p class="sub"><strong>Artifacts</strong> es el nombre que Claude les da a las cosas que creas con êÂ©l y que quedan guardadas: documentos, presentaciones, diseêÂ±os y paneles. Aparecen en la pestaêÂ±a <strong>Artifacts</strong> (en el menêÂº de la izquierda de claude.ai o directamente en <a href="https://claude.ai/artifacts" target="_blank" rel="noopener">claude.ai/artifacts</a>). AllêÂ­ eliges un modelo o simplemente lo pides en la conversaciêÂ³n. Lo que creas es privado hasta que lo compartes y se puede exportar como PowerPoint, Google Slides, PDF, MP4 o HTML.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Las cinco herramientas: Docs, Slides, Design, Dashboards, Motion y el kit" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Las cinco herramientas: Docs, Slides, Design, Dashboards, Motion y el kit" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸Â§Â  Primero, el contexto</h3><p>Una buena herramienta sin contexto entrega resultados genêÂ©ricos. El kit empieza con un Proyecto que le dice a Claude quiêÂ©n eres, quêÂ© ofreces y cêÂ³mo te comunicas.</p></div>
     <div class="card"><h3>ê°Å¸Å½Â¨ Tu marca en todo</h3><p>Un <strong>design system</strong> ê¢â¬âel êÂ«manual de marcaêÂ» que Claude guarda y usa por su cuenta: colores, fuentes, logo y estiloê¢â¬â creado a partir de un PDF, capturas del sitio o del logo. Con una sola referencia basta para empezar; despuêÂ©s, todo tendrêÂ¡ tu sello.</p></div>
@@ -211,7 +212,7 @@
 
   <div class="step"><div class="b">1</div><div>
     <h3>Contexto: dile a Claude quiêÂ©n eres</h3>
-    <p>En claude.ai, abre <strong>Projects</strong> (menêÂº de la izquierda) ê¢â¬Âº <strong>New project</strong>. Dentro del Proyecto hay un campo de <strong>Instructions</strong>: pega ahêÂ­ el modelo <a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/contexto/instrucoes-do-projeto.md" target="_blank" rel="noopener"><code>kit/contexto/instrucoes-do-projeto.md</code></a> ya completado. êÂ¿Prefieres no completarlo por tu cuenta? Usa el prompt para que Claude te entreviste. Para ver cêÂ³mo queda, abre el <a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/contexto/exemplo/instrucoes-clinica.md" target="_blank" rel="noopener">ejemplo completado</a> (una consultora para clêÂ­nicas). Sube tambiêÂ©n 2 o 3 archivos de referencia (una presentaciêÂ³n comercial o una propuesta que haya funcionado).</p>
+    <p>En claude.ai, abre <strong>Projects</strong> (menêÂº de la izquierda) ê¢â¬Âº <strong>New project</strong>. Dentro del Proyecto hay un campo de <strong>Instructions</strong>: pega ahêÂ­ el modelo <a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/contexto/instrucoes-do-projeto.md" target="_blank" rel="noopener"><code>kit/contexto/instrucoes-do-projeto.md</code></a> ya completado. êÂ¿Prefieres no completarlo por tu cuenta? Usa el prompt para que Claude te entreviste. Para ver cêÂ³mo queda, abre el <a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/contexto/exemplo/instrucoes-clinica.md" target="_blank" rel="noopener">ejemplo completado</a> (una consultora para clêÂ­nicas). Sube tambiêÂ©n 2 o 3 archivos de referencia (una presentaciêÂ³n comercial o una propuesta que haya funcionado).</p>
 <pre><span class="c"># kit/prompts/01-entrevista-contexto.md (fragmento)</span>
 <span class="k">Quiero crear las instrucciones de un Proyecto en Claude para que trabajes como
 mi asistente de oficina. EntrevêÂ­stame.</span>
@@ -223,7 +224,7 @@ mi asistente de oficina. EntrevêÂ­stame.</span>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Marca: crea tu design system</h3>
-    <p>En una conversaciêÂ³n dentro de tu Proyecto, adjunta el PDF de tu marca, capturas del sitio o el logo y pide el design system. Extrae colores, fuentes, uso del logo y estilo. El resultado es aproximado: revisa una vez los colores con la hoja <a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/design-system-modelo.md" target="_blank" rel="noopener"><code>kit/design-system-modelo.md</code></a>. DespuêÂ©s, para verlo o editarlo: en la configuraciêÂ³n de Claude, busca <strong>Design systems</strong> (en la app en inglêÂ©s aparece en Settings ê¢â¬Âº Capabilities).</p>
+    <p>En una conversaciêÂ³n dentro de tu Proyecto, adjunta el PDF de tu marca, capturas del sitio o el logo y pide el design system. Extrae colores, fuentes, uso del logo y estilo. El resultado es aproximado: revisa una vez los colores con la hoja <a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/design-system-modelo.md" target="_blank" rel="noopener"><code>kit/design-system-modelo.md</code></a>. DespuêÂ©s, para verlo o editarlo: en la configuraciêÂ³n de Claude, busca <strong>Design systems</strong> (en la app en inglêÂ©s aparece en Settings ê¢â¬Âº Capabilities).</p>
 <pre><span class="c"># kit/prompts/02-design-system.md (fragmento)</span>
 <span class="k">AdjuntêÂ© el PDF de mi marca. Crea un design system para mi marca.</span>
 1. Extrae: paleta (cêÂ³digo y uso de cada color), fuentes, logo sobre fondo claro y oscuro,
@@ -242,7 +243,7 @@ mi asistente de oficina. EntrevêÂ­stame.</span>
 3. Portada con el nombre y el logo DEL CLIENTE.
 4. Problema ê¢â â quêÂ© cambia ê¢â â cêÂ³mo lo hacemos ê¢â â plazo ê¢â â inversiêÂ³n ê¢â â siguiente paso.
 5. MêÂ¡ximo 10 diapositivas, con notas del presentador. No inventes cifras.</pre>
-    <p>Otras piezas: documento con el Claude de un colega (<a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/04-docs-colega.md" target="_blank" rel="noopener"><code>04-docs-colega.md</code></a>), publicaciêÂ³n o pêÂ¡gina de venta (<a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/05-design-peca.md" target="_blank" rel="noopener"><code>05-design-peca.md</code></a>), panel de nêÂºmeros (<a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/06-dashboard-numeros.md" target="_blank" rel="noopener"><code>06-dashboard-numeros.md</code></a>) y animaciêÂ³n (<a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/07-motion-explicativo.md" target="_blank" rel="noopener"><code>07-motion-explicativo.md</code></a>).</p>
+    <p>Otras piezas: documento con el Claude de un colega (<a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/04-docs-colega.md" target="_blank" rel="noopener"><code>04-docs-colega.md</code></a>), publicaciêÂ³n o pêÂ¡gina de venta (<a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/05-design-peca.md" target="_blank" rel="noopener"><code>05-design-peca.md</code></a>), panel de nêÂºmeros (<a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/06-dashboard-numeros.md" target="_blank" rel="noopener"><code>06-dashboard-numeros.md</code></a>) y animaciêÂ³n (<a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/07-motion-explicativo.md" target="_blank" rel="noopener"><code>07-motion-explicativo.md</code></a>).</p>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
@@ -303,33 +304,33 @@ Antes de armar todo, muêÂ©strame solo lo que cambiêÂ³ respecto al mode
   <p class="sub">Haz clic en el nombre del archivo para abrirlo en GitHub. Usa el botêÂ³n <strong>Copy raw file</strong> (êÂ­cono de dos hojas, en la esquina superior derecha del texto) y pêÂ©galo en Claude. No necesitas una cuenta de GitHub.</p>
   <div class="tblwrap"><table class="tbl">
     <tr><th>Archivo</th><th>Para quêÂ© sirve</th></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/contexto/instrucoes-do-projeto.md" target="_blank" rel="noopener"><code>kit/contexto/instrucoes-do-projeto.md</code></a></td><td>Modelo de êÂ«quiêÂ©n soyêÂ» para las Instructions del Proyecto (paso 1)</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/contexto/exemplo/instrucoes-clinica.md" target="_blank" rel="noopener"><code>kit/contexto/exemplo/instrucoes-clinica.md</code></a></td><td>El mismo modelo completado con un ejemplo ficticio</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/01-entrevista-contexto.md" target="_blank" rel="noopener"><code>kit/prompts/01-entrevista-contexto.md</code></a></td><td>Claude te entrevista y redacta el contexto</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/02-design-system.md" target="_blank" rel="noopener"><code>kit/prompts/02-design-system.md</code></a></td><td>Tu marca se convierte en un design system (paso 2)</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/design-system-modelo.md" target="_blank" rel="noopener"><code>kit/design-system-modelo.md</code></a></td><td>Hoja para revisar colores, fuentes y logo</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/03-slides-proposta.md" target="_blank" rel="noopener"><code>kit/prompts/03-slides-proposta.md</code></a></td><td>De la reuniêÂ³n a la propuesta en diapositivas</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/04-docs-colega.md" target="_blank" rel="noopener"><code>kit/prompts/04-docs-colega.md</code></a></td><td>Documento con Claude para un colega + rutina semanal</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/05-design-peca.md" target="_blank" rel="noopener"><code>kit/prompts/05-design-peca.md</code></a></td><td>PublicaciêÂ³n, folleto o pêÂ¡gina de venta con tu marca</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/06-dashboard-numeros.md" target="_blank" rel="noopener"><code>kit/prompts/06-dashboard-numeros.md</code></a></td><td>Elegir los nêÂºmeros y armar el panel</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/07-motion-explicativo.md" target="_blank" rel="noopener"><code>kit/prompts/07-motion-explicativo.md</code></a></td><td>Un informe se convierte en una animaciêÂ³n de 30 segundos</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/prompts/08-reusar-modelo.md" target="_blank" rel="noopener"><code>kit/prompts/08-reusar-modelo.md</code></a></td><td>La pieza aprobada se convierte en un modelo (paso 4)</td></tr>
-    <tr><td><a href="https://github.com/linnoff88-dev/claude-escritorio/blob/main/kit/es/checklist-planos.md" target="_blank" rel="noopener"><code>kit/checklist-planos.md</code></a></td><td>QuêÂ© incluye tu plan + lista de verificaciêÂ³n antes de compartir</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/contexto/instrucoes-do-projeto.md" target="_blank" rel="noopener"><code>kit/contexto/instrucoes-do-projeto.md</code></a></td><td>Modelo de êÂ«quiêÂ©n soyêÂ» para las Instructions del Proyecto (paso 1)</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/contexto/exemplo/instrucoes-clinica.md" target="_blank" rel="noopener"><code>kit/contexto/exemplo/instrucoes-clinica.md</code></a></td><td>El mismo modelo completado con un ejemplo ficticio</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/01-entrevista-contexto.md" target="_blank" rel="noopener"><code>kit/prompts/01-entrevista-contexto.md</code></a></td><td>Claude te entrevista y redacta el contexto</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/02-design-system.md" target="_blank" rel="noopener"><code>kit/prompts/02-design-system.md</code></a></td><td>Tu marca se convierte en un design system (paso 2)</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/design-system-modelo.md" target="_blank" rel="noopener"><code>kit/design-system-modelo.md</code></a></td><td>Hoja para revisar colores, fuentes y logo</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/03-slides-proposta.md" target="_blank" rel="noopener"><code>kit/prompts/03-slides-proposta.md</code></a></td><td>De la reuniêÂ³n a la propuesta en diapositivas</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/04-docs-colega.md" target="_blank" rel="noopener"><code>kit/prompts/04-docs-colega.md</code></a></td><td>Documento con Claude para un colega + rutina semanal</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/05-design-peca.md" target="_blank" rel="noopener"><code>kit/prompts/05-design-peca.md</code></a></td><td>PublicaciêÂ³n, folleto o pêÂ¡gina de venta con tu marca</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/06-dashboard-numeros.md" target="_blank" rel="noopener"><code>kit/prompts/06-dashboard-numeros.md</code></a></td><td>Elegir los nêÂºmeros y armar el panel</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/07-motion-explicativo.md" target="_blank" rel="noopener"><code>kit/prompts/07-motion-explicativo.md</code></a></td><td>Un informe se convierte en una animaciêÂ³n de 30 segundos</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/prompts/08-reusar-modelo.md" target="_blank" rel="noopener"><code>kit/prompts/08-reusar-modelo.md</code></a></td><td>La pieza aprobada se convierte en un modelo (paso 4)</td></tr>
+    <tr><td><a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/blob/main/kit/es/checklist-planos.md" target="_blank" rel="noopener"><code>kit/checklist-planos.md</code></a></td><td>QuêÂ© incluye tu plan + lista de verificaciêÂ³n antes de compartir</td></tr>
   </table></div>
-  <div class="cta" style="margin-top:22px"><a class="btn" href="https://github.com/linnoff88-dev/claude-escritorio/tree/main/kit/es" target="_blank" rel="noopener">Abrir el kit en GitHub</a></div>
+  <div class="cta" style="margin-top:22px"><a class="btn" href="https://github.com/linnoff88-dev/arckhe-claude-escritorio/tree/main/kit/es" target="_blank" rel="noopener">Abrir el kit en GitHub</a></div>
 </div></section>
 
 <section id="videos"><div class="wrap">
   <span class="chip">Videos</span>
   <h2>Descubre cêÂ³mo funciona</h2>
-  <div style="position:relative;aspect-ratio:16/9;max-width:860px;margin:18px auto 10px;border-radius:14px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube-nocookie.com/embed/_2CN3ef0HPU" title="Claude EscritêÂ³rio" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p style="text-align:center">Las 5 herramientas y el mêÂ©todo en 4 pasos, en 2 min 32 s (en portuguêÂ©s).<br><a href="https://www.instagram.com/ARCKHê.tds/">VersiêÂ³n corta (reel) en Instagram y TikTok: @ARCKHê.tds</a></p>
+  <div style="position:relative;aspect-ratio:16/9;max-width:860px;margin:18px auto 10px;border-radius:14px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube-nocookie.com/embed/_2CN3ef0HPU" title="Claude EscritêÂ³rio" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p style="text-align:center">Las 5 herramientas y el mêÂ©todo en 4 pasos, en 2 min 32 s (en portuguêÂ©s).<br><a href="https://www.instagram.com/ARCKHê.tds/">VersiêÂ³n corta (reel) en Instagram y TikTok: @ARCKHê.tds</a></p>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Claude</div><div class="pill">Artifacts</div><div class="pill">Design system</div><div class="pill">Prompts</div>
     <p style="margin-top:18px">Claude EscritêÂ³rio êÂ· kit abierto y gratuito êÂ·
-      <a href="https://github.com/linnoff88-dev/claude-escritorio">linnoff88-dev/claude-escritorio</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-claude-escritorio">linnoff88-dev/claude-escritorio</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

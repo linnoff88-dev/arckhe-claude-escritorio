@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![Your office inside Claude](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Your office inside Claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-escritorio/
 
 ## What it is
 
@@ -10,7 +10,7 @@ A free kit for using Claude as your office: writing documents, building presenta
 
 ## ðŸ“– User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-claude-escritorio/
 
 ## The process, start to finish
 

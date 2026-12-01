@@ -11,4 +11,4 @@ Quatro passos, na ordem. Monta uma vez, usa todo dia.
 
 Antes de comeêÂ§ar e antes de compartilhar: `checklist-planos.md`.
 
-Guia completo: https://linnoff88-dev.github.io/
+Guia completo: https://linnoff88-dev.github.io/arckhe-claude-escritorio/
