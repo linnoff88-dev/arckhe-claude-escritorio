@@ -28,4 +28,4 @@ Docs, Slides y Design: todos los planes, incluido el gratuito. Dashboards: beta,
 
 ## Licencia
 
-Contenido abierto de ARCKHê AI ê¢â¬â êÂºsalo, cêÂ³pialo y adêÂ¡ptalo. https://ARCKHê AI
+Contenido abierto de ARCKHÉ AI ê¢â¬â êÂºsalo, cêÂ³pialo y adêÂ¡ptalo. https://ARCKHÉ AI
