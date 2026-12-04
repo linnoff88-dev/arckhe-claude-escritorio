@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![Your office inside Claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-escritorio/
+[![Your office inside Claude](https://linnoff88-dev.github.io/arckhe-claude-escritorio/guia/)](https://linnoff88-dev.github.io/arckhe-claude-escritorio/
 
 ## What it is
 
