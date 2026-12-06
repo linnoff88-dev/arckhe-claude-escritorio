@@ -30,4 +30,4 @@ Docs, Slides e Design: todos os planos, inclusive o grátis. Dashboards: beta, s
 
 ## Licença
 
-Conteúdo aberto do ARCKHÉ AI — use, copie e adapte. https://linnoff88-dev.github.io/arckhe-claude-escritorio
+Conteúdo aberto do ARCKHÉ AI — use, copie e adapte. https://linnoff88-dev.github.io/arckhe-claude-escritorio/
