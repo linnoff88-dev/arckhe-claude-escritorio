@@ -1,8 +1,8 @@
-# ê°Å¸ââê¯Â¸Â Claude Escritório
+# 🗂️ Claude Escritório
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Tu oficina dentro de Claude](https://linnoff88-dev.github.io/arckhe-claude-escritorio/guia/)](https://linnoff88-dev.github.io/arckhe-claude-escritorio/
+[![Tu oficina dentro de Claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-escritorio/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ Un kit gratuito para usar Claude como oficina: escribir documentos, armar presen
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-claude-escritorio/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-claude-escritorio/guia/es/**
 
 ## El proceso, de principio a fin
 
@@ -28,4 +28,4 @@ Docs, Slides y Design: todos los planes, incluido el gratuito. Dashboards: beta,
 
 ## Licencia
 
-Contenido abierto de ARCKHÉ AI — úsalo, cópialo y adáptalo. https://ARCKHÉ AI
+Contenido abierto de ARCKHÉ AI — úsalo, cópialo y adáptalo. https://linnoff88-dev.github.io/arckhe-claude-escritorio/arckhe-claude-escritorio
